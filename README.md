@@ -62,3 +62,4 @@ Bind region capture to a single key and never reach for the tray icon again. The
 Screenpresso and Screenpresso Pro are trademarks of their respective owner. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Feature availability and behaviour may vary by version and licence tier.
 
 <!-- m:16dba7daca -->
+
